@@ -1,0 +1,7 @@
+services:
+  bedrockerz:
+    build: .
+    container_name: weston-bedrockerz
+    restart: unless-stopped
+    ports:
+      - "8090:80"
